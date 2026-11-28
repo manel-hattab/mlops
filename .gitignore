@@ -10,3 +10,4 @@ __pycache__/
 # Fichiers locaux MLflow
 mlruns/
 mlflow.db
+model/
